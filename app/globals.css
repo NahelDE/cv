@@ -25,3 +25,11 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@media print {
+    /* Pas de fonds ni de couleurs à imprimer : économie d'encre */
+    * {
+        background: transparent !important;
+        color: #000 !important;
+    }
+}

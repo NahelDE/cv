@@ -17,7 +17,7 @@ const competences: [string, string[]][] = [
     ["Développement web", ["HTML", "CSS"]],
     ["Bases relationnelles", ["PostgreSQL", "SQL"]],
     ["NoSQL et big data", ["MongoDB", "Cassandra", "Neo4j", "Spark"]],
-    ["Conteneurisation et CI/CD", ["Docker", "Jenkins", "Nomad"]],
+    ["Conteneurisation et CI/CD", ["Docker",     "Jenkins", "Nomad"]],
     ["Tests", ["Selenium", "REST Assured"]],
     ["Système", ["Linux", "Bash"]],
     ["Outils", ["Git", "IntelliJ IDEA", "PHPStorm", "VS Code", "Eclipse"]],
@@ -57,7 +57,7 @@ export default function Home() {
                                 Étudiant en 3e année de BUT Informatique
                             </p>
                         </div>
-                        <div className="shrink-0">
+                        <div className="shrink-0 print:hidden">
                             <ThemeToggle />
                         </div>
                     </div>
@@ -68,7 +68,7 @@ export default function Home() {
                                 À la recherche d'un stage de 14 semaines à partir du 15 mars 2027.
                             </p>
 
-                            <div className="mt-5 md:mt-6 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
+                            <div className="mt-5 md:mt-6 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap print:hidden">
                                 <a
                                     href={`${basePath}/Nahel_DELILLE_CV.pdf`}
                                     download
