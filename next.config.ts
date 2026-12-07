@@ -7,6 +7,14 @@ const nextConfig: NextConfig = {
     output: "export", // génère un site 100 % statique dans le dossier /out
     basePath,
     images: { unoptimized: true },
+    turbopack: {
+        rules: {
+            "*.css": {
+                loaders: ["@tailwindcss/turbopack"],
+                as: "*.css",
+            },
+        },
+    },
 };
 
 export default nextConfig;
